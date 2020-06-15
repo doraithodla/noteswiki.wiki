@@ -1,3 +1,2 @@
-#Currently Reading
-0. [[Education]] by J.Krishnamurti
-0. [[Machine Learning for Humans]]
+* [[Education]] by J.Krishnamurti
+* [[Machine Learning for Humans]]
