@@ -2,4 +2,4 @@
 - [100K context windows](https://blog.gopenai.com/how-to-speed-up-llms-and-use-100k-context-window-all-tricks-in-one-place-ffd40577b4c)
 - [GPT4 can't ace MIT](https://flower-nutria-41d.notion.site/No-GPT4-can-t-ace-MIT-b27e6796ab5a48368127a98216c76864)
 - [Introducing 100K context windows](https://www.anthropic.com/index/100k-context-windows)
-- 
+- [Fast Transformer Decoding](https://arxiv.org/pdf/1911.02150.pdf?fname=cm&font=TypeI)
